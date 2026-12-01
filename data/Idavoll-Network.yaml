@@ -26,8 +26,8 @@ metrics:
       value: 17096
   youtube: []
   github:
-    - date: 2023-12-31
-      value: 6
+    - date: 2026-12-01
+      value: 7
   discord: []
   blog: []
   app_downloads: []

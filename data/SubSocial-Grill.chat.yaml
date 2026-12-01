@@ -34,8 +34,8 @@ metrics:
     - date: 2023-12-31
       value: 815
   github:
-    - date: 2026-02-01
-      value: 28
+    - date: 2026-12-01
+      value: 29
   discord: []
   blog:
     - date: 2023-12-31

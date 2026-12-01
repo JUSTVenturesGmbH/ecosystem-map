@@ -35,8 +35,8 @@ metrics:
     - date: 2023-12-31
       value: 2000
   github:
-    - date: 2026-02-01
-      value: 228
+    - date: 2026-12-01
+      value: 229
   discord:
     - date: 2026-04-01
       value: 1684
@@ -45,5 +45,5 @@ metrics:
       value: 288
   app_downloads: []
   github_pushed_at:
-    - date: 2026-04-01
-      value: 1774030629
+    - date: 2026-12-01
+      value: 1793918609
